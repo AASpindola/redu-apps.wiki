@@ -148,4 +148,8 @@ Na pasta `redu-apps/conf` crie uma pasta chamada `META-INF`. Dentro do `redu-app
 
 ## Cloudinary Service
 
+É necessário ter uma conta no serviço do Cloudinary, e informar os dados da conta no `application.conf`. A conta pode ser criada em <http://cloudinary.com/>.
+
 ## Elastic Search
+
+É necessário ter o Elastic Search rodando na máquina para executar o projeto. Mais informações podem ser obtidas em <http://www.elasticsearch.org/>.
