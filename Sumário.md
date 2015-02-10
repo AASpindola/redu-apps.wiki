@@ -4,8 +4,6 @@
 
 # Informações Gerais
 
-[Documentação](https://github.com/AASpindola/redu-apps/wiki/Documenta%C3%A7%C3%A3o)
-
 [Ferramentas](https://github.com/AASpindola/redu-apps/wiki/Ferramentas)
 
 [Instalação](https://github.com/AASpindola/redu-apps/wiki/Instala%C3%A7%C3%A3o)
