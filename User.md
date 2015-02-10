@@ -10,7 +10,7 @@ Usuário básico, o atributo _role_ determina qual é o seu papel na comunidade.
 
 **User**() 
 
-    Usado pelo Hibernate, que precisa de um construtor vazio por usar o método [Class\<T\>.newInstance()](http://java.sun.com/javase/6/docs/api/java/lang/Class.html#newInstance%28%29)
+    Usado pelo EntityManager, que precisa de um construtor vazio por usar o método [Class\<T\>.newInstance()](http://java.sun.com/javase/6/docs/api/java/lang/Class.html#newInstance%28%29)
 
 ## Métodos
     
