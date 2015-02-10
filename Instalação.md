@@ -109,8 +109,12 @@ cloudinary {
   }
 }
 
-elasticsearch.server="address to the elasticsearch server"
 #example: 127.0.0.1:9200
+elasticsearch.server="address to the elasticsearch server"
+
+#This is the encryption key used to save the User passwords to your database
+encryption.key=""
+
 ```
 
 ## XML de Persistênca (EntityManager)
