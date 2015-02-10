@@ -19,7 +19,7 @@ Marcel de S. Campos Rebouças (mscr [at] cin.ufpe.br)
 Pedro Augusto T. de Morais Coutinho (patmc [at] cin.ufpe.br)
 
 ### Contribuições significativas:
-Toda a equipe do Redu e OpenRedu (`https://github.com/redu/`)
+Toda a equipe do Redu e OpenRedu (<https://github.com/redu/>)
 
 ### Professores da UFPE:
 Alex Sandro Gomes (asg [at] cin.ufpe.br)
@@ -36,9 +36,9 @@ Este Wiki foi criado para organizar as informações sobre a plataforma, além d
 
 # Essencial para instalação:
 
-* Play Framework (`http://www.playframework.com/`)
-* Mysql (`http://www.mysql.com/`)
-* Elastic Search (`http://www.elasticsearch.org/`)
+* Play Framework (<http://www.playframework.com/>)
+* Mysql (<http://www.mysql.com/>)
+* Elastic Search (<http://www.elasticsearch.org/>)
 
 # Informação de Licença
 
@@ -50,7 +50,7 @@ Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
 
-    http://www.apache.org/licenses/LICENSE-2.0
+    <http://www.apache.org/licenses/LICENSE-2.0>
 
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
@@ -62,11 +62,11 @@ limitations under the License.
 
 Para mais informações sobre o projeto e outros desenvolvimentos relacionados ao OpenRedu, consultar a página da disciplina de Engenharia de Software Educativo da Universidade Federal de Pernambuco:
 
-`https://sites.google.com/a/cin.ufpe.br/ese/`
+<https://sites.google.com/a/cin.ufpe.br/ese/>
 
 OpenRedu na UFPE:
 
-`http://openredu.cin.ufpe.br/`
+<http://openredu.cin.ufpe.br/>
 
 # Other Languages
 
