@@ -1,4 +1,4 @@
-Elasticsearch
-Cloudinary
-Mysql
-Play Framework
+# Elasticsearch
+# Cloudinary
+# Mysql
+# Play Framework
