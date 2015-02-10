@@ -34,7 +34,7 @@ Este Wiki foi criado para organizar as informações sobre a plataforma, além d
 * Modify; Mostrar como um administrador pode alterar o código e usá-lo para atender suas necessidades
 * Clarify; Documentar as diferentes classes e componentes da plataforma
 
-# Essencial para instalação:
+# Essencial para instalação
 
 * Play Framework (<http://www.playframework.com/>)
 * Mysql (<http://www.mysql.com/>)
