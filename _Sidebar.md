@@ -10,6 +10,8 @@
 
 [Essencial para instalação](https://github.com/AASpindola/redu-apps/wiki#essencial-para-instala%C3%A7%C3%A3o)
 
+[Documentação](https://github.com/AASpindola/redu-apps/wiki/Sum%C3%A1rio)
+
 [Informação de Licença](https://github.com/AASpindola/redu-apps/wiki#informa%C3%A7%C3%A3o-de-licen%C3%A7a)
 
 [Mais informações](https://github.com/AASpindola/redu-apps/wiki#mais-informa%C3%A7%C3%B5es)
