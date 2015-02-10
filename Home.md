@@ -39,6 +39,7 @@ Este Wiki foi criado para organizar as informações sobre a plataforma, além d
 * Play Framework (<http://www.playframework.com/>)
 * Mysql (<http://www.mysql.com/>)
 * Elastic Search (<http://www.elasticsearch.org/>)
+* Cloudinary (<http://cloudinary.com/>)
 
 # Informação de Licença
 
