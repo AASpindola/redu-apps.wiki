@@ -144,6 +144,8 @@ Na pasta `redu-apps/conf` crie uma pasta chamada `META-INF`. Dentro do `redu-app
 ```
 ## Banco de Dados
 
+É necessário criar um database chamado `reduapps`. Isso pode ser feito através do comando `CREATE DATABASE reduapps` no console do MySQL, após ter logado com o usuário e a senha colocados no `application.conf`. 
+
 ## Cloudinary Service
 
 ## Elastic Search
