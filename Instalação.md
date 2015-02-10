@@ -1,3 +1,5 @@
+## Arquivo principal de configuração
+
 Na pasta `redu-apps/conf` crie um arquivo `application.conf` seguindo o template, preenchendo os campos vazios.
 
 ```
@@ -87,3 +89,11 @@ cloudinary {
 elasticsearch.server="address to the elasticsearch server"
 #example: 127.0.0.1:9200
 ```
+
+## XML de Persistênca (EntityManager)
+
+## Banco de Dados
+
+## Cloudinary Service
+
+## Elastic Search
