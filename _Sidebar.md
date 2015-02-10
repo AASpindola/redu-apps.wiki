@@ -1,3 +1,5 @@
+[Sumário de Páginas](https://github.com/AASpindola/redu-apps/wiki/Sum%C3%A1rio)
+
 [Introdução](https://github.com/AASpindola/redu-apps/wiki#introdu%C3%A7%C3%A3o)
 
 [Desenvolvedores do Projeto](https://github.com/AASpindola/redu-apps/wiki#desenvolvedores-do-projeto)
