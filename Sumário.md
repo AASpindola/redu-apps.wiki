@@ -8,8 +8,6 @@
 
 [Ferramentas](https://github.com/AASpindola/redu-apps/wiki/Ferramentas)
 
-***
-
 [Instalação](https://github.com/AASpindola/redu-apps/wiki/Instala%C3%A7%C3%A3o)
 
 [Internacionalização i18n](https://github.com/AASpindola/redu-apps/wiki/Internacionaliza%C3%A7%C3%A3o-i18n)
