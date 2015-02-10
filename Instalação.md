@@ -3,19 +3,19 @@
 Faça download do arquivo zip deste repositório através deste link: [Download ZIP](https://github.com/AASpindola/redu-apps/archive/master.zip)
 Ou então clone o repositório para si: `git clone git@github.com:AASpindola/redu-apps.git`
 
-**Play Framework: **
+**Play Framework:**
 
 https://playframework.com/
 
-**Mysql: **
+**Mysql:**
 
 https://www.mysql.com/
 
-**Elastic Search: **
+**Elastic Search:**
 
 http://elasticsearch.org/
 
-**Java 8: **
+**Java 8:**
 
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
