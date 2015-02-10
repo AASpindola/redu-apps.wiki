@@ -26,3 +26,5 @@
 [User](https://github.com/AASpindola/redu-apps/wiki/User)
 
 [User Session](https://github.com/AASpindola/redu-apps/wiki/User-session)
+
+[XML Parser](https://github.com/AASpindola/redu-apps/wiki/XML-Parser)
