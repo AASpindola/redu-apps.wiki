@@ -37,6 +37,7 @@ Este Wiki foi criado para organizar as informações sobre a plataforma, além d
 # Essencial para instalação
 
 * Play Framework (<http://www.playframework.com/>)
+* Java 8 (<http://www.oracle.com/>)
 * Mysql (<http://www.mysql.com/>)
 * Elastic Search (<http://www.elasticsearch.org/>)
 * Cloudinary (<http://cloudinary.com/>)
